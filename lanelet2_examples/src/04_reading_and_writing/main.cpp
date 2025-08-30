@@ -12,7 +12,7 @@
 #undef NDEBUG
 
 namespace {
-std::string exampleMapPath = std::string(PKG_DIR) + "/../lanelet2_maps/res/mapping_example.osm";
+std::string exampleMapPath = "lanelet2_maps/res/mapping_example.osm";
 
 std::string tempfile(const std::string& name) {
   char tmpDir[] = "/tmp/lanelet2_example_XXXXXX";

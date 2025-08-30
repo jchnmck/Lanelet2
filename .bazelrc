@@ -1,0 +1,9 @@
+build --cxxopt=-std=c++17
+
+# Use this when building debug binaries
+build:dbg --compilation_mode=dbg
+build:dbg --copt=-g
+build:dbg --strip=never
+build:dbg --linkopt=-g
+
+build --disk_cache=~/.cache/bazel
